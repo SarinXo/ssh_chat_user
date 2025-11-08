@@ -1,0 +1,1 @@
+. "/home/sarinxo/CLionProjects/untitled/build/Debug/generators/conanrunenv-debug-x86_64.sh"
